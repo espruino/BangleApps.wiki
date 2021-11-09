@@ -1,0 +1,20 @@
+# Welcome to the Bangle.js wiki!
+
+## Getting started
+
+Bangle.js simple Getting Started information is available at:
+
+* [Bangle.js 1](https://banglejs.com/start)
+* [Bangle.js 2](https://banglejs.com/start2)
+
+## Recommended Apps
+
+Once you're up and running and connected with the [App Loader](https://banglejs.com/apps/) you might want to install some apps. Here are some recommended ones:
+
+* [Android](https://banglejs.com/apps/#android) - This provides integration with the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your Android phone and allows you to see messages and other information on your watch.
+* [iOS](https://banglejs.com/apps/#ios) - This provides integration with iOS phones and allows you to see messages and other information on your watch.
+* [Heart Rate Monitor](https://banglejs.com/apps/#hrm) - see live PPG (heart rate) measurements from the heart rate sensor on Bangle.js
+* [Open Street Map](https://banglejs.com/apps/#openstmap) - upload a map of a specific area to your Bangle.js
+
+
+Feel free to edit this wiki and add new suggested apps and information!
