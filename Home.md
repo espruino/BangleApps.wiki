@@ -7,9 +7,9 @@ Bangle.js simple Getting Started information is available at:
 * [Bangle.js 1](https://banglejs.com/start)
 * [Bangle.js 2](https://banglejs.com/start2)
 
-## Common questions
+## FAQ: Frequently asked questions
 
-* ...
+* **What are the letters in the top right of the screen?** These are from the [Bluetooth ID Widget](https://banglejs.com/apps/#widid). If you have more than one Bangle then you can use these to differentiate them when connecting via Bluetooth. If you don't want it, go to [the App Loader](https://banglejs.com/apps), connect, go to `My Apps`, and uninstall it.
 
 ## Recommended Apps
 
