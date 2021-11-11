@@ -7,6 +7,10 @@ Bangle.js simple Getting Started information is available at:
 * [Bangle.js 1](https://banglejs.com/start)
 * [Bangle.js 2](https://banglejs.com/start2)
 
+## Common questions
+
+* ...
+
 ## Recommended Apps
 
 Once you're up and running and connected with the [App Loader](https://banglejs.com/apps/) you might want to install some apps. Here are some recommended ones:
