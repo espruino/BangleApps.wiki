@@ -10,6 +10,8 @@ Bangle.js simple Getting Started information is available at:
 ## FAQ: Frequently asked questions
 
 * **What are the letters in the top right of the screen?** These are from the [Bluetooth ID Widget](https://banglejs.com/apps/#widid). If you have more than one Bangle then you can use these to differentiate them when connecting via Bluetooth. If you don't want it, go to [the App Loader](https://banglejs.com/apps), connect, go to `My Apps`, and uninstall it.
+* **How do I update the watch's firmware?** The apps can be updated just by clicking `Update` in `My Apps` in the App Loader, but the watch firmware itself needs to be updated using these instructions: https://www.espruino.com/Bangle.js2#firmware-updates
+
 
 ## Recommended Apps
 
