@@ -9,6 +9,10 @@ Bangle.js simple Getting Started information is available at:
 
 ## FAQ: Frequently asked questions
 
+* **How do I get back to the clock?** Long-pressing the one button will take you back to the default clock app
+* **Why isn't the touchscreen responding?** The touchscreen is only active when the lock symbol isn't displayed in the top left hand corner. Unlocking can be configured in several ways but the easiest is just to press the button.
+* **How do I open apps?** When viewing the clock wake the watch if necessary then short press the button once to go to the launcher. In the default launcher, drag the screen to scroll, and tap the icon you want to launch
+* **How do I select from menus?** In text menus, you don't need to tap on the text line to select it. Instead, drag your finger up and down to change the selected entry, and then tap anywhere to select.
 * **What are the letters in the top right of the screen?** These are from the [Bluetooth ID Widget](https://banglejs.com/apps/#widid). If you have more than one Bangle then you can use these to differentiate them when connecting via Bluetooth. If you don't want it, go to [the App Loader](https://banglejs.com/apps), connect, go to `My Apps`, and uninstall it.
 * **How do I update the watch's firmware?** The apps can be updated just by clicking `Update` in `My Apps` in the App Loader, but the watch firmware itself needs to be updated using these instructions: https://www.espruino.com/Bangle.js2#firmware-updates
 * **How do I assemble the wooden Bangle.js 2 Charge Cradle?** It's not immediately obvious so there is a video at https://youtu.be/M1T2oitL85I
