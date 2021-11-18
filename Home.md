@@ -9,6 +9,7 @@ Bangle.js simple Getting Started information is available at:
 
 ## FAQ: Frequently asked questions
 
+* **What is currently implemented/available** See [this page](Bangle.js-2-Status)
 * **How do I get back to the clock?** Long-pressing the one button will take you back to the default clock app
 * **Why isn't the touchscreen responding?** The touchscreen is only active when the lock symbol isn't displayed in the top left hand corner. Unlocking can be configured in several ways but the easiest is just to press the button.
 * **How do I open apps?** When viewing the clock wake the watch if necessary then short press the button once to go to the launcher. In the default launcher, drag the screen to scroll, and tap the icon you want to launch
