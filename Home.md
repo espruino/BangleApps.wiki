@@ -9,6 +9,7 @@ Bangle.js simple Getting Started information is available at:
 
 ## FAQ: Frequently asked questions
 
+* **How do I set the time?** You can do so from the Settings app on the watch (see below about using the menus) but we'd recommend just going to the [the App Loader](https://banglejs.com/apps) website. If the watch time hasn't been set, when you connect the time and timezone will automatically be set up to that of your Web Browser. You can force it later using `Set Bangle.js time` in the `About` tab.
 * **What is currently implemented/available** See [this page](Bangle.js-2-Status)
 * **How do I get back to the clock?** Long-pressing the one button will take you back to the default clock app
 * **Why isn't the touchscreen responding?** The touchscreen is only active when the lock symbol isn't displayed in the top left hand corner. Unlocking can be configured in several ways but the easiest is just to press the button.
