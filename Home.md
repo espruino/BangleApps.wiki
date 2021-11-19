@@ -27,6 +27,8 @@ Bangle.js simple Getting Started information is available at:
 * **Web IDE** means [this website](https://www.espruino.com/ide/) which can be used to write/debug applications for Bangle.js
 * **Emulator** is fake Bangle.js that runs inside the Web Browser and can be used to test some features on the Bangle without a real device. It can be accessed from the connection menu of [the Web IDE](https://www.espruino.com/ide/)
 * The **Launcher** is the menu that lets you choose which app to 'launch'. It's usually accessible from the Clock by short-pressing the button.
+* **Locked** is when the touchscreen is made inactive, so that touches on the watch face will not have any effect.
+* **Unlocked** is when the touchscreen is active and usable (a button press usually unlocks the screen, but unlock methods can be configured in the settings app)
 
 ## Recommended Apps
 
