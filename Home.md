@@ -17,8 +17,15 @@ Bangle.js simple Getting Started information is available at:
 * **What are the letters in the top right of the screen?** These are from the [Bluetooth ID Widget](https://banglejs.com/apps/#widid). If you have more than one Bangle then you can use these to differentiate them when connecting via Bluetooth. If you don't want it, go to [the App Loader](https://banglejs.com/apps), connect, go to `My Apps`, and uninstall it.
 * **How do I update the watch's firmware?** The apps can be updated just by clicking `Update` in `My Apps` in the App Loader, but the watch firmware itself needs to be updated using these instructions: https://www.espruino.com/Bangle.js2#firmware-updates
 * **How do I assemble the wooden Bangle.js 2 Charge Cradle?** It's not immediately obvious so there is a video at https://youtu.be/M1T2oitL85I
-* **How do I get notiifications on Android?** You install the [Android](https://banglejs.com/apps/#android) app on Bangle.js, and then the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your phone.
-* **How do I get notiifications on iOS?** You install the [iOS](https://banglejs.com/apps/#ios) app on Bangle.js, and then simply pair the phone with your iOS device
+* **How do I get notifications on Android?** You install the [Android](https://banglejs.com/apps/#android) app on Bangle.js, and then the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your phone.
+* **How do I get notifications on iOS?** You install the [iOS](https://banglejs.com/apps/#ios) app on Bangle.js, and then simply pair the phone with your iOS device
+
+## Glossary
+
+* **App Loader** / **App Store** means [this website](https://banglejs.com/apps/) which can be used to load apps onto the Bangle
+* **Web IDE** means [this website](https://www.espruino.com/ide/) which can be used to write/debug applications for Bangle.js
+* **Emulator** is fake Bangle.js that runs inside the Web Browser and can be used to test some features on the Bangle without a real device. It can be accessed from the connection menu of [the Web IDE](https://www.espruino.com/ide/)
+* The **Launcher** is the menu that lets you choose which app to 'launch'. It's usually accessible from the Clock by short-pressing the button.
 
 ## Recommended Apps
 
