@@ -37,6 +37,7 @@ you connecting from other devices until you manually disable it.
 
 Once you're up and running and connected with the [App Loader](https://banglejs.com/apps/) you might want to install some apps. Here are some recommended ones:
 
+* [Pedometer Widget](https://banglejs.com/apps/#widpedom) - show your current step count for the day in the top bar
 * [Android](https://banglejs.com/apps/#android) - This provides integration with the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your Android phone and allows you to see messages and other information on your watch.
 * [iOS](https://banglejs.com/apps/#ios) - This provides integration with iOS phones and allows you to see messages and other information on your watch.
 * [Heart Rate Monitor](https://banglejs.com/apps/#hrm) - see live PPG (heart rate) measurements from the heart rate sensor on Bangle.js
