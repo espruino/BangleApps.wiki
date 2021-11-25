@@ -41,6 +41,7 @@ Once you're up and running and connected with the [App Loader](https://banglejs.
 * [iOS](https://banglejs.com/apps/#ios) - This provides integration with iOS phones and allows you to see messages and other information on your watch.
 * [Heart Rate Monitor](https://banglejs.com/apps/#hrm) - see live PPG (heart rate) measurements from the heart rate sensor on Bangle.js
 * [Open Street Map](https://banglejs.com/apps/#openstmap) - upload a map of a specific area to your Bangle.js
+* [Recorder](https://banglejs.com/apps/#recorder) - can be used to record GPS/heart rate/steps/etc and then export them as GPX/KML/CSV files for use in apps like Strava.
 
 
 Feel free to edit this wiki and add new suggested apps and information!
