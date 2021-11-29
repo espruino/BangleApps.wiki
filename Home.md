@@ -43,6 +43,7 @@ Once you're up and running and connected with the [App Loader](https://banglejs.
 * [Heart Rate Monitor](https://banglejs.com/apps/#hrm) - see live PPG (heart rate) measurements from the heart rate sensor on Bangle.js
 * [Open Street Map](https://banglejs.com/apps/#openstmap) - upload a map of a specific area to your Bangle.js
 * [Recorder](https://banglejs.com/apps/#recorder) - can be used to record GPS/heart rate/steps/etc and then export them as GPX/KML/CSV files for use in apps like Strava.
+* [Languages](https://banglejs.com/apps/#locale) - provides translations for different countries. At the moment this will not translate app apps, but will change dates, speed, distance, temperature, etc. More [info here](https://www.espruino.com/Bangle.js+Locale)
 
 
 Feel free to edit this wiki and add new suggested apps and information!
