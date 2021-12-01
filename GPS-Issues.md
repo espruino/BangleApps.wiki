@@ -8,9 +8,9 @@ The GPS can take several minutes to get a first fix.  Place the watch outside in
 
 The simplest way to do this is to connect to the watch through the IDE and then type the following commands in the left hand window.
 
-``
-Bangle.on('GPS', (f)=>{console.log(f);} );
+    Bangle.on('GPS', (f)=>{console.log(f);} );
 
-Bangle.setGPSPower(1);
-``
+    Bangle.setGPSPower(1);
+
+
 
