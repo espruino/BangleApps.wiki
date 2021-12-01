@@ -7,6 +7,11 @@ Bangle.js simple Getting Started information is available at:
 * [Bangle.js 1](https://banglejs.com/start)
 * [Bangle.js 2](https://banglejs.com/start2)
 
+## Important Usage Information
+
+* Always unplug the charge cable after use. While the Bangle.js 2 cable is over-current protected, it could still attach itself and cause damage to other devices.
+* There is a small (3.3v) voltage applied across the middle contacts of the Bangle.js 2 charge connector. This can in extreme cases cause skin irritation - [see here for more information](https://www.espruino.com/Bangle.js2#-skin-irritation-warning).
+
 ## FAQ: Frequently asked questions
 
 * **How do I set the time?** You can do so from the Settings app on the watch (see below about using the menus) but we'd recommend just going to the [the App Loader](https://banglejs.com/apps) website. If the watch time hasn't been set, when you connect the time and timezone will automatically be set up to that of your Web Browser. You can force it later using `Set Bangle.js time` in the `About` tab.
