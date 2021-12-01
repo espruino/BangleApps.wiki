@@ -18,6 +18,11 @@ The code simply prints out the fix object sent by the GPS to the Bangle.
 The second command powers on the GPS.
 
 If the GPS is working you should see timestamps coming back from the GPS.
+In the example below we can see 3 events from the GPS.
+The first response has no data at all except the hdop value of 25.5
+The 2nd response has a timestamp - this tells us that the GPS chip is responding and its clock is set
+If the GPS clock is not set it might take a lot longer for the GPS to get a fix.
+The 3rd response is 1 second later and basically the same as response 2.
 
 ```
 
@@ -35,3 +40,6 @@ If the GPS is working you should see timestamps coming back from the GPS.
   "satellites": 0, "fix": 0, "hdop": 25.5 }
 
 ```
+
+The same check can be done using the GPStouch app in that the timestamp at the bottom of the screen will show 00:00:00 before the GPS has responded but once the GPS has sent an event to the app,  the app will display the timestamp sent in the GPS fix data.  
+
