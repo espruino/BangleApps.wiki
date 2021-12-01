@@ -28,7 +28,8 @@ you connecting from other devices until you manually disable it.
 * **How do I get notifications on Android?** You install the [Android](https://banglejs.com/apps/#android) app on Bangle.js, and then the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your phone.
 * **How do I get notifications on iOS?** You install the [iOS](https://banglejs.com/apps/#ios) app on Bangle.js, and then simply pair the phone with your iOS device
 * **How do I use the App Loader from iOS?** You need to install the [WebBLE app](https://apps.apple.com/us/app/webble/id1193531073) in your iPhone, and then go to the [App Loader at https://banglejs.com/apps](https://banglejs.com/apps) from within the WebBLE app itself. WebBLE is not able to add Web Bluetooth support to existing web browsers like Safari or Chrome - it only works for pages loaded inside WebBLE.
-
+* ** [I am having trouble with the GPS] (https://github.com/espruino/BangleApps/wiki/GPS-Issues)
+ 
 ## Glossary
 
 * **App Loader** / **App Store** means [this website](https://banglejs.com/apps/) which can be used to load apps onto the Bangle
