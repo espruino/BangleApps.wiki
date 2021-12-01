@@ -19,6 +19,7 @@ The second command powers on the GPS.
 
 If the GPS is working you should see timestamps coming back from the GPS.
 
+```
 
   { "lat": NaN, "lon": NaN, "alt": NaN, "speed": 0,
   "course": 0, "time": undefined, "satellites": 0, "fix": 0, "hdop": 25.5 }
@@ -33,3 +34,4 @@ If the GPS is working you should see timestamps coming back from the GPS.
   "time": Date: Wed Dec 1 2021 00:31:39 GMT+0000,
   "satellites": 0, "fix": 0, "hdop": 25.5 }
 
+```
