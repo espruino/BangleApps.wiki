@@ -10,7 +10,7 @@ Bangle.js simple Getting Started information is available at:
 ## Important Usage Information
 
 * Always unplug the charge cable after use. While the Bangle.js 2 cable is over-current protected, it could still attach itself and cause damage to other devices.
-* There is a small voltage on the middle contacts on the back of Bangle.js 2. This can in extreme cases cause skin irritation - [see here for more information](https://www.espruino.com/Bangle.js2#skin-irritation-warning).
+* There is a small voltage on the middle contacts on the back of Bangle.js 2. This can in extreme cases cause some corrosion of the contacts and even skin irritation. If you start to see this happening we'd strongly suggest cleaning and then covering the two middle contacts - [see here for more information](https://www.espruino.com/Bangle.js2#skin-irritation-warning).
 * Bangle.js is IP67 water resistant (1 meter, 30 mins max). This means it should not be used for swimming.
 
 ## FAQ: Frequently asked questions
