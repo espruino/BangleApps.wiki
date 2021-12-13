@@ -7,6 +7,8 @@ Bangle.js simple Getting Started information is available at:
 * [Bangle.js 1](https://banglejs.com/start)
 * [Bangle.js 2](https://banglejs.com/start2)
 
+**If you've read those and the FAQ on this page (below) and you're still having problems, please [ask on the Bangle.js forum](http://forum.espruino.com/microcosms/1424/).** Please do not ask question on KickStarter comments, YouTube comments, Twitter, or personal forum message to Gordon, etc as it's very hard to give useful, detailed responses.
+
 ## Important Usage Information
 
 * Always unplug the charge cable after use. While the Bangle.js 2 cable is over-current protected, it could still attach itself and cause damage to other devices.
