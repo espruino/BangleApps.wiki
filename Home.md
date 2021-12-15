@@ -33,7 +33,8 @@ Bangle.js simple Getting Started information is available at:
 * **How do I get notifications on iOS?** You install the [iOS](https://banglejs.com/apps/#ios) app on Bangle.js, and then simply pair the phone with your iOS device
 * **How do I use the App Loader from iOS?** You need to install the [WebBLE app](https://apps.apple.com/us/app/webble/id1193531073) in your iPhone, and then go to the [App Loader at https://banglejs.com/apps](https://banglejs.com/apps) from within the WebBLE app itself. WebBLE is not able to add Web Bluetooth support to existing web browsers like Safari or Chrome - it only works for pages loaded inside WebBLE.
 * **I am having trouble with the GPS** See [GPS Issues](https://github.com/espruino/BangleApps/wiki/GPS-Issues)
- 
+* **My screen get shifted up with `-> Bluetooth` messages, my settings don't seem to be applying** This is because your `.boot0` file has got corrupted on the Bangle. It's a problem that can occur on some Bangle.js v2 with Bangle.js firmwares before `2.10v240`. Make sure all your apps are up to date, then go to `Settings -> Utils -> Rewrite Settings`. This will fix the issue, however to stop it happening again you'll need to [update your Bangle.js firmware](https://www.espruino.com/Bangle.js2#firmware-updates)
+
 ## Glossary
 
 * **App Loader** / **App Store** means [this website](https://banglejs.com/apps/) which can be used to load apps onto the Bangle
