@@ -7,6 +7,10 @@ Bangle.js simple Getting Started information is available at:
 * [Bangle.js 1](https://banglejs.com/start)
 * [Bangle.js 2](https://banglejs.com/start2)
 
+There's also a video for getting started with Bangle.js 2:
+
+[![Getting Started with Bangle.js 2](http://img.youtube.com/vi/EfwjPPZNKJc/0.jpg)](http://www.youtube.com/watch?v=EfwjPPZNKJc "Getting Started with Bangle.js 2")]
+
 **If you've read those and the FAQ on this page (below) and you're still having problems, please [ask on the Bangle.js forum](http://forum.espruino.com/microcosms/1424/).** Please do not ask question on KickStarter comments, YouTube comments, Twitter, or personal forum message to Gordon, etc as it's very hard to give useful, detailed responses.
 
 ## Important Usage Information
@@ -43,6 +47,16 @@ Bangle.js simple Getting Started information is available at:
 * The **Launcher** is the menu that lets you choose which app to 'launch'. It's usually accessible from the Clock by short-pressing the button.
 * **Locked** is when the touchscreen is made inactive, so that touches on the watch face will not have any effect.
 * **Unlocked** is when the touchscreen is active and usable (a button press usually unlocks the screen, but unlock methods can be configured in the settings app)
+
+## Firmware Updates
+
+Two types of software run on Bangle.js:
+
+* There's the apps, which can be updated with the [App Loader](https://banglejs.com/apps/)
+* Then there's the Bangle.js firmware. While there is a beta 
+
+
+
 
 ## Recommended Apps
 
