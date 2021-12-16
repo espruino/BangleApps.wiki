@@ -48,14 +48,13 @@ There's also a video for getting started with Bangle.js 2:
 * **Locked** is when the touchscreen is made inactive, so that touches on the watch face will not have any effect.
 * **Unlocked** is when the touchscreen is active and usable (a button press usually unlocks the screen, but unlock methods can be configured in the settings app)
 
+
 ## Firmware Updates
 
 Two types of software run on Bangle.js:
 
 * There's the apps, which can be updated with the [App Loader](https://banglejs.com/apps/)
-* Then there's the Bangle.js firmware. While there is a beta 
-
-
+* Then there's the Bangle.js firmware, which is like the watch's OS. While there is a beta version of a firmware updater in the App Loader, it is not recommended that you use it right now. Instead, use the [Bangle.js 1](https://www.espruino.com/Bangle.js#firmware-updates) or [Bangle.js 2](https://www.espruino.com/Bangle.js2#firmware-updates) instructions
 
 
 ## Recommended Apps
