@@ -41,6 +41,7 @@ There's also a video for getting started with Bangle.js 2:
 
 ## Developing Apps for Bangle JS
 * [Bangle JS Tutorials](https://www.espruino.com/Bangle.js2#tutorials)
+* **How can I learn Javascript?** Do the [Tutorials at W3Schools](https://www.w3schools.com/js/)
 * [Espruino API Reference](https://banglejs.com/reference)
 * The Bangle github [README](https://github.com/espruino/BangleApps) provides lots of information with regards to packaging your app into your app loader.
 * **How can I best document my App ?**  Please ensure you create a README file. Screenshots are really helpful, and enable users to quickly decide if they want to use your app.
