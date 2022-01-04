@@ -41,6 +41,8 @@ There's also a video for getting started with Bangle.js 2:
 
 ## Developing Apps for Bangle JS
 [Bangle JS Tutorials](https://www.espruino.com/Bangle.js2#tutorials)
+[Espruino API Reference](https://banglejs.com/reference)
+The Bangle github [README](https://github.com/espruino/BangleApps) provides lots of information with regards to packaging your app into your app loader.
 * **How can I best document my App ?**  Please ensure you create a README file. Screenshots are really helpful, and enable users to quickly decide if they want to use your app.
 * **How can I get a screenshot** Run your app, connect using the IDE, in the left hand side type g.dump(); click on the image and download it.  For Bangle JS 1, you will need to take a photo of the watch or run the app in the emulator and use the screenshot facility in the emulator.
 * **What size should app icons be?** 48x48 pixels.
