@@ -42,6 +42,9 @@ There's also a video for getting started with Bangle.js 2:
 ## Developing Apps for Bangle JS
 * **How can I best document my App ?**  Please ensure you create a README file. Screenshots are really helpful.
 * **How can I get a screenshot** Run your app, connect using the IDE, in the left hand side type g.dump(); click on the image and download it.  For Bangle JS 1, you will need to take a photo of the watch or run the app in the emulator and use the screenshot facility in the emulator.
+* **what size should app icons be?** 48x48 pixels.
+* **My App wont load from my AppLoader** Check that your apps.json file is correct. Check that your code subdirectory name matches the id for the App.
+* **All apps come up as unknown in my AppLoader** check you have not missed a comma or bracket in your apps.json file.
 
 ## Glossary
 
