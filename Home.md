@@ -40,9 +40,9 @@ There's also a video for getting started with Bangle.js 2:
 * **My screen get shifted up with `-> Bluetooth` messages, my settings don't seem to be applying** This is because your `.boot0` file has got corrupted on the Bangle. It's a problem that can occur on some Bangle.js v2 with Bangle.js firmwares before `2.10v240`. Make sure all your apps are up to date, then go to `Settings -> Utils -> Rewrite Settings`. This will fix the issue, however to stop it happening again you'll need to [update your Bangle.js firmware](https://www.espruino.com/Bangle.js2#firmware-updates)
 
 ## Developing Apps for Bangle JS
-* **How can I best document my App ?**  Please ensure you create a README file. Screenshots are really helpful.
+* **How can I best document my App ?**  Please ensure you create a README file. Screenshots are really helpful, and enable users to quickly decide if they want to use your app.
 * **How can I get a screenshot** Run your app, connect using the IDE, in the left hand side type g.dump(); click on the image and download it.  For Bangle JS 1, you will need to take a photo of the watch or run the app in the emulator and use the screenshot facility in the emulator.
-* **what size should app icons be?** 48x48 pixels.
+* **What size should app icons be?** 48x48 pixels.
 * **My App wont load from my AppLoader** Check that your apps.json file is correct. Check that your code subdirectory name matches the id for the App.
 * **All apps come up as unknown in my AppLoader** check you have not missed a comma or bracket in your apps.json file.
 
