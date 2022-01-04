@@ -39,6 +39,10 @@ There's also a video for getting started with Bangle.js 2:
 * **I am having trouble with the GPS** See [GPS Issues](https://github.com/espruino/BangleApps/wiki/GPS-Issues)
 * **My screen get shifted up with `-> Bluetooth` messages, my settings don't seem to be applying** This is because your `.boot0` file has got corrupted on the Bangle. It's a problem that can occur on some Bangle.js v2 with Bangle.js firmwares before `2.10v240`. Make sure all your apps are up to date, then go to `Settings -> Utils -> Rewrite Settings`. This will fix the issue, however to stop it happening again you'll need to [update your Bangle.js firmware](https://www.espruino.com/Bangle.js2#firmware-updates)
 
+## Developing Apps for Bangle JS
+* ** How can I best document my App ?**  Please ensure you create a README file. Screenshots are really helpful.
+* ** How can I get a screenshot ** Run your app, connect using the IDE, in the left hand side type g.dump(); click on the image and download it.
+
 ## Glossary
 
 * **App Loader** / **App Store** means [this website](https://banglejs.com/apps/) which can be used to load apps onto the Bangle
