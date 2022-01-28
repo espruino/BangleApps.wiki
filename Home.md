@@ -21,7 +21,7 @@ There's also a video for getting started with Bangle.js 2:
 
 ## FAQ: Frequently asked questions
 
-* **How do I set the time?** You can do so from the Settings app on the watch (see below about using the menus) but we'd recommend just going to the [the App Loader](https://banglejs.com/apps) website. If the watch time hasn't been set, when you connect the time and timezone will automatically be set up to that of your Web Browser. You can force it later using `Set Bangle.js time` in the `About` tab.
+* **How do I set the time?** You can do so from the Settings app on the watch (see below about using the menus) but we'd recommend just going to the [the App Loader](https://banglejs.com/apps) website. If the watch time hasn't been set, when you connect the time and timezone will automatically be set up to that of your Web Browser. You can force it later using `Set Bangle.js time` in the `More...` tab.
 * **I could connect to my Bangle, but now I can't - what's up?** Bangle.js can only have one Bluetooth connection at a time. 
    * Are you still connected to the Bangle from another PC/Phone? Gadgetbridge on Android as well as iOS ANCS will keep a connection open which will stop you connecting from other devices until you manually disable it.
    * Did you connect to the Bangle from your OS's Bluetooth menu? (Android, iOS, MacOS, Windows, etc) If so, try 'unpairing' and then try connecting again but from [the App Loader](https://banglejs.com/apps).
