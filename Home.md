@@ -50,6 +50,7 @@ There's also a video for getting started with Bangle.js 2:
 * **What size should app icons be?** 48x48 pixels.
 * **My App wont load from my AppLoader** Check that your apps.json file is correct. Check that your code subdirectory name matches the id for the App.
 * **All apps come up as unknown in my AppLoader** check you have not missed a comma or bracket in your apps.json file.
+* **How long does it take for my App to appear in the official loader?** [see this conversation](http://forum.espruino.com/conversations/372931/)
 
 ## Glossary
 
