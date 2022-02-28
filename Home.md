@@ -25,6 +25,7 @@ There's also a video for getting started with Bangle.js 2:
 * **I could connect to my Bangle, but now I can't - what's up?** Bangle.js can only have one Bluetooth connection at a time. 
    * Are you still connected to the Bangle from another PC/Phone? Gadgetbridge on Android as well as iOS ANCS will keep a connection open which will stop you connecting from other devices until you manually disable it.
    * Did you connect to the Bangle from your OS's Bluetooth menu? (Android, iOS, MacOS, Windows, etc) If so, try 'unpairing' and then try connecting again but from [the App Loader](https://banglejs.com/apps).
+   * Make sure that `Settings -> Bluetooth -> BLE` and  `Settings -> Bluetooth -> Programmable` are switched to "On".
 * **What is currently implemented/available** See [this page](Bangle.js-2-Status)
 * **How do I get back to the clock?** Long-pressing the one button will take you back to the default clock app
 * **Why isn't the touchscreen responding?** The touchscreen is only active when the lock symbol isn't displayed in the top left hand corner. Unlocking can be configured in several ways but the easiest is just to press the button.
