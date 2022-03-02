@@ -10,6 +10,7 @@ Bangle.js 2 Implementation Status
 | JIT Compiler | To be implemented ~Jan 2022 |
 | Android app (internet access) | We've agreed with [Gadgetbridge](http://www.espruino.com/Gadgetbridge) that we can have a special internet-enabled version on the App Store. To be implemented ~Jan 2022 |
 | Run Tracking | In progress. There'll be a new BangleRun-style app using [Recorder](https://banglejs.com/apps/#recorder) for run recording |
+| Mini Motorways Game | In Progress by @Ronin0000 |
 | ... | ... |
 
 Please feel free to add extra features here along with links to the forum discussion
