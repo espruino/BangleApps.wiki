@@ -13,3 +13,12 @@ Bangle.js 2 Implementation Status
 | ... | ... |
 
 Please feel free to add extra features here along with links to the forum discussion
+
+## Bangle.js 2 App Implementation Status
+
+| App| Status |
+|---------|--------|
+| Mini Motorways | In Progress |
+| ... | ... |
+
+Please feel free to add new apps you are making here.
