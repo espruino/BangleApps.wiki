@@ -73,7 +73,7 @@ There's also a video for getting started with Bangle.js 2:
 Two types of software run on Bangle.js:
 
 * There's the apps, which are JavaScript and can be updated with the [App Loader](https://banglejs.com/apps/)
-* Then there's the Bangle.js firmware, which is like the watch's OS. While there is a beta version of a firmware updater in the App Loader, it is not recommended that you use it right now. Instead, use the [Bangle.js 1](https://www.espruino.com/Bangle.js#firmware-updates) or [Bangle.js 2](https://www.espruino.com/Bangle.js2#firmware-updates) instructions to update it.
+* Then there's the Bangle.js firmware, which is the watch's OS. There is a [firmware updater in the App Loader](https://banglejs.com/apps/?id=fwupdate) which we'd recommend you use on Bangle.js 2. For Bangle.js 1 or more information, check out the [Bangle.js 1](https://www.espruino.com/Bangle.js#firmware-updates) or [Bangle.js 2](https://www.espruino.com/Bangle.js2#firmware-updates) instructions to update it.
 
 
 ## Recommended Apps
