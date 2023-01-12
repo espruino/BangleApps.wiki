@@ -11,6 +11,8 @@ There's also a video for getting started with Bangle.js 2:
 
 [![Getting Started with Bangle.js 2](http://img.youtube.com/vi/EfwjPPZNKJc/0.jpg)](http://www.youtube.com/watch?v=EfwjPPZNKJc "Getting Started with Bangle.js 2")]
 
+**NOTE:** This video uses an older Bangle.js firmware which shows a different style of menu. In the current menu system you can just drag and tap on the menu item you want.
+
 **If you've read those and the FAQ on this page (below) and you're still having problems, please [ask on the Bangle.js forum](http://forum.espruino.com/microcosms/1424/).** Please do not ask question on KickStarter comments, YouTube comments, Twitter, or personal forum message to Gordon, etc as it's very hard to give useful, detailed responses.
 
 ## Important Usage Information
