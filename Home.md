@@ -18,7 +18,7 @@ There's also a video for getting started with Bangle.js 2:
 * Always unplug the charge cable after use. While the Bangle.js 2 cable is over-current protected, it could still attach itself and cause damage to other devices.
 * Do not force the charge cable onto the Bangle. If it is not magnetically attracted it's probably the wrong way around, and could cause damage to your Bangle.
 * There is a small voltage on the two middle contacts on the back of Bangle.js 2 (your Bangle should ship with some tape covering these). Without the tape, the voltage can in extreme cases cause corrosion of the contacts and even skin irritation - [see here for more information](https://www.espruino.com/Bangle.js2#contact-corrosion-skin-irritation).
-* While the Bangle.js 1 is IP68 water resistant (up to 10m underwater) the Bangle.js 2 is only IP67 water resistant (1m, 30 mins max in ideal lab conditions). This means the Bangle.js 2 should not be used for swimming or even baths.
+* While the Bangle.js 1 is IP68 water resistant (up to 10m underwater) the Bangle.js 2 is only IP67 water resistant (1m, 30 mins max in ideal lab conditions with cold water). This means the Bangle.js 2 should not be used for swimming, baths or even showers.
 
 ## FAQ: Frequently asked questions
 
@@ -28,10 +28,11 @@ There's also a video for getting started with Bangle.js 2:
    * Did you connect to the Bangle from your OS's Bluetooth menu? (Android, iOS, MacOS, Windows, etc) If so, try 'unpairing' and then try connecting again but from [the App Loader](https://banglejs.com/apps).
    * Make sure that `Settings -> Bluetooth -> BLE` and  `Settings -> Bluetooth -> Programmable` are switched to "On".
 * **What is currently implemented/available** See [this page](Bangle.js-2-Status)
-* **How do I get back to the clock?** Long-pressing the one button will take you back to the default clock app
-* **Why isn't the touchscreen responding?** The touchscreen is only active when the lock symbol isn't displayed in the top left hand corner. Unlocking can be configured in several ways but the easiest is just to press the button.
-* **How do I open apps?** When viewing the clock wake the watch if necessary then short press the button once to go to the launcher. In the default launcher, drag the screen to scroll, and tap the icon you want to launch
-* **How do I select from menus?** In text menus, you don't need to tap on the text line to select it. Instead, drag your finger up and down to change the selected entry, and then tap anywhere to select.
+* **How do I get back to the clock?** Long-pressing the one button will always take you back to the default clock app, or if there is a red back-arrow in the top-left corner of the screen, that (or the button) can often be tapped to go back.
+* **Why isn't the touchscreen responding?** The touchscreen is only active when the lock symbol isn't displayed in the top left hand corner. Unlocking can be configured in several ways but the easiest is just to press the button. If you've removed the lock widget app, the lock icon won't show.
+* **How do I open apps?** When viewing the clock wake the watch if necessary (with a button press) then short press the button once to go to the launcher. In the default launcher, drag the screen to scroll, and tap the icon you want to launch
+* **Why does my backlight keep turning on?** By default Bangle.js has a 'wake on twist' feature enabled that can sometimes register a twist when there isn't one. This can be turned off from `Settings -> System -> LCD -> Wake on Twist`
+* **How do I select from menus?** In text menus, drag your finger up and down to change the selected entry, and then tap on the menu item to select (When Bangle.js 2 launched, this behaviour was different).
 * **What are the letters in the top right of the screen?** These are from the [Bluetooth ID Widget](https://banglejs.com/apps/#widid). If you have more than one Bangle then you can use these to differentiate them when connecting via Bluetooth. If you don't want it, go to [the App Loader](https://banglejs.com/apps), connect, go to `My Apps`, and uninstall it.
 * **How do I update the watch's firmware?** The apps can be updated just by clicking `Update` in `My Apps` in the App Loader, but the watch firmware itself needs to be updated using these instructions: https://www.espruino.com/Bangle.js2#firmware-updates
 * **How do I assemble the wooden Bangle.js 2 Charge Cradle?** It's not immediately obvious so there is a video at https://youtu.be/M1T2oitL85I
@@ -39,11 +40,20 @@ There's also a video for getting started with Bangle.js 2:
 * **How do I get notifications on iOS?** You install the [iOS](https://banglejs.com/apps/#ios) app on Bangle.js, and then simply pair the phone with your iOS device
 * **How do I use the App Loader from iOS?** You need to install the [WebBLE app](https://apps.apple.com/us/app/webble/id1193531073) in your iPhone, and then go to the [App Loader at https://banglejs.com/apps](https://banglejs.com/apps) from within the WebBLE app itself. WebBLE is not able to add Web Bluetooth support to existing web browsers like Safari or Chrome - it only works for pages loaded inside WebBLE.
 * **I am having trouble with the GPS** See [GPS Issues](https://github.com/espruino/BangleApps/wiki/GPS-Issues)
-* **My screen get shifted up with `-> Bluetooth` messages, my settings don't seem to be applying** This is because your `.boot0` file has got corrupted on the Bangle. It's a problem that can occur on some Bangle.js v2 with Bangle.js firmwares before `2.10v240`. Make sure all your apps are up to date, then go to `Settings -> Utils -> Rewrite Settings`. This will fix the issue, however to stop it happening again you'll need to [update your Bangle.js firmware](https://www.espruino.com/Bangle.js2#firmware-updates)
-* **I'm only getting a few days battery life** Here are some tips for getting maximum battery life, in no particular order:  1) Mininmise the use of the GPS.  If the GPS is left on it will drain the battery within 6 hours.   2) Minimise use of the heart rate monitor.   Set heart rate monitoring to off or every 10 minutes in the Health app.   3) Set the LCD brightness to a lower value (for example 0.3), 4) set the LCD timeout to 5 or 10 seconds.  5) Turn off wake on twist. 6) Turn off Bluetooth 7) Use a clock that updates once per minute 8) Avoid flashing lots of apps to the storage, doing this several times a day will drain the battery.
-* **My Bangle.js is running slow** - this may be because the flash memory has got fragmented. Try going into the `Settings` menu, `Utils`, then `Compact Storage`. It may take a minute or two but will drastically improve your Bangle's speed
+* **My screen get shifted up with `-> Bluetooth` messages, my settings don't seem to be applying** This is because your `.boot0` file has got corrupted on the Bangle. It's a problem that can occur on some Bangle.js v2 with Bangle.js firmwares before `2.11`. Make sure all your apps are up to date, then go to `Settings -> Utils -> Rewrite Settings`. This will fix the issue, however to stop it happening again you'll need to [update your Bangle.js firmware](https://www.espruino.com/Bangle.js2#firmware-updates)
+* **I'm only getting a few days battery life** Here are some tips for getting maximum battery life, in no particular order:
+  * Minimise the use of the GPS.  If the GPS is left on it will drain the battery within 6 hours.   
+  * Minimise use of the heart rate monitor.   Set heart rate monitoring to off or every 10 minutes in the Health app.   
+  * Set the LCD brightness to a lower value (for example 0.3)
+  * Set the LCD timeout to 5 or 10 seconds
+  * Turn off `Settings -> System -> LCD -> Wake on Twist`
+  * Turn off Bluetooth (this has quite a low impact on battery life)
+  * Use a clock that updates once per minute 
+  * Avoid flashing lots of apps to the storage, doing this several times a day will drain the battery.
+* **My Bangle.js is running slow** - First, ensure your firmware is up to date - new firmwares have had big speed improvements. Otherwise this may be because the flash memory has got fragmented. Try going into the `Settings` menu, `Utils`, then `Compact Storage`. It may take a minute or two but should improve your Bangle's speed.
 * **Gadgetbridge can't see my Bangle.js** - Gadgetbridge needs `Location Access` set to `Always` in Android in order to find Bluetooth devices properly (on some Android devices, it only gets set to `While App is Running`). If you go to Android `Settings` then `Location access`  and `App access to location` then you can set `Bangle.js Gadgetbridge` as having access all the time.
 * **Gadgetbridge keeps disconnecting from my Bangle.js** - It may be that your phone is doing some 'battery usage optimisation' and deciding that Gadgetbridge should be shut down. See https://dontkillmyapp.com/ for device-specific advice on how to stop this happening.
+* **All my measurements in `°C`, `km`, `mph`, my date is the wrong format** - this is the default for Bangle.js. To change this, install the [Languages App](https://banglejs.com/apps/?id=locale) and set your country. After this, most apps should use the correct units.
 
 
 ## Developing Apps for Bangle JS
