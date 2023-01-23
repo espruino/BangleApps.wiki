@@ -52,6 +52,8 @@ There's also a video for getting started with Bangle.js 2:
   * Turn off Bluetooth (this has quite a low impact on battery life)
   * Use a clock that updates once per minute 
   * Avoid flashing lots of apps to the storage, doing this several times a day will drain the battery.
+* **The back of my Bangle looks scratched (where the heart rate monitor is)** - the heart rate monitor comes with a protective covering which is a very soft plastic film and scratches easily. Please just remove it!
+* **The Heart rate monitor isn't working well** - check the last point - you may need to remove the protective film! The HRM currently doesn't work well when you are moving around, but if you don't move suddenly the heart rate monitor should pick your heart rate up in ~30 seconds.
 * **My Bangle.js is running slow** - First, ensure your firmware is up to date - new firmwares have had big speed improvements. Otherwise this may be because the flash memory has got fragmented. Try going into the `Settings` menu, `Utils`, then `Compact Storage`. It may take a minute or two but should improve your Bangle's speed.
 * **Gadgetbridge can't see my Bangle.js** - Gadgetbridge needs `Location Access` set to `Always` in Android in order to find Bluetooth devices properly (on some Android devices, it only gets set to `While App is Running`). If you go to Android `Settings` then `Location access`  and `App access to location` then you can set `Bangle.js Gadgetbridge` as having access all the time.
 * **Gadgetbridge keeps disconnecting from my Bangle.js** - It may be that your phone is doing some 'battery usage optimisation' and deciding that Gadgetbridge should be shut down. See https://dontkillmyapp.com/ for device-specific advice on how to stop this happening.
