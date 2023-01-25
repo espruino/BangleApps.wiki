@@ -58,7 +58,7 @@ There's also a video for getting started with Bangle.js 2:
 * **Gadgetbridge can't see my Bangle.js** - Gadgetbridge needs `Location Access` set to `Always` in Android in order to find Bluetooth devices properly (on some Android devices, it only gets set to `While App is Running`). If you go to Android `Settings` then `Location access`  and `App access to location` then you can set `Bangle.js Gadgetbridge` as having access all the time.
 * **Gadgetbridge keeps disconnecting from my Bangle.js** - It may be that your phone is doing some 'battery usage optimisation' and deciding that Gadgetbridge should be shut down. See https://dontkillmyapp.com/ for device-specific advice on how to stop this happening.
 * **All my measurements in `°C`, `km`, `mph`, my date is the wrong format** - this is the default for Bangle.js. To change this, install the [Languages App](https://banglejs.com/apps/?id=locale) and set your country. After this, most apps should use the correct units.
-
+* **Can I rearrange the widgets?** Yes! You can usually remove a widget just by uninstalling the relevant app from the app loader, and to move them around you can use the widget editor app: https://banglejs.com/apps/?id=wid_edit
 
 ## Developing Apps for Bangle JS
 * [Bangle JS Tutorials](https://www.espruino.com/Bangle.js2#tutorials)
