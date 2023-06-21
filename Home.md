@@ -9,7 +9,7 @@ Bangle.js simple Getting Started information is available at:
 
 There's also a video for getting started with Bangle.js 2:
 
-[![Getting Started with Bangle.js 2](http://img.youtube.com/vi/aoNray1iuBM/0.jpg)](http://www.youtube.com/watch?v=aoNray1iuBM "Getting Started with Bangle.js 2"))
+[![Getting Started with Bangle.js 2](http://img.youtube.com/vi/aoNray1iuBM/0.jpg)](http://www.youtube.com/watch?v=aoNray1iuBM "Getting Started with Bangle.js 2")
 
 **NOTE:** This video uses an older Bangle.js firmware which shows a different style of menu. In the current menu system you can just drag and tap on the menu item you want.
 
