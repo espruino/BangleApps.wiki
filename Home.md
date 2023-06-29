@@ -40,7 +40,11 @@ There's also a video for getting started with Bangle.js 2:
 * **How do I assemble the wooden Bangle.js 2 Charge Cradle?** It's not immediately obvious so there is a video at https://youtu.be/M1T2oitL85I
 * **How do I get notifications on Android?** You install the [Android](https://banglejs.com/apps/#android) app on Bangle.js, and then the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your phone.
 * **How do I get notifications on iOS?** You install the [iOS](https://banglejs.com/apps/#ios) app on Bangle.js, and then simply pair the phone with your iOS device
-* **How do I use the App Loader from iOS?** You need to install the [WebBLE app](https://apps.apple.com/us/app/webble/id1193531073) in your iPhone, and then go to the [App Loader at https://banglejs.com/apps](https://banglejs.com/apps) from within the WebBLE app itself. WebBLE is not able to add Web Bluetooth support to existing web browsers like Safari or Chrome - it only works for pages loaded inside WebBLE.
+* **How do I use the App Loader from iOS?** You need to install a Web Bluetooth browser for iOS (see the list below) as there isn't one built in. Once installed go to the [App Loader at https://banglejs.com/apps](https://banglejs.com/apps) from within the browser app you just installed. On iOS apps can't add Web Bluetooth functionality to Safari itself.
+  * [WebBLE](https://apps.apple.com/us/app/webble/id1193531073) (recommended) - $1.99
+  * [Bluefy](https://apps.apple.com/us/app/bluefy-web-ble-browser/id1492822055) - free
+  * [Connect Browser](https://apps.apple.com/us/app/connect-browser/id1543475842) - free
+  * [Web Browser Connect](https://apps.apple.com/us/app/web-browser-connect/id1469354266) - free
 * **I am having trouble with the GPS** See [GPS Issues](https://github.com/espruino/BangleApps/wiki/GPS-Issues)
 * **My screen get shifted up with `-> Bluetooth` messages, my settings don't seem to be applying** This is because your `.boot0` file has got corrupted on the Bangle. It's a problem that can occur on some Bangle.js v2 with Bangle.js firmwares before `2.11`. Make sure all your apps are up to date, then go to `Settings -> Utils -> Rewrite Settings`. This will fix the issue, however to stop it happening again you'll need to [update your Bangle.js firmware](https://www.espruino.com/Bangle.js2#firmware-updates)
 * **I'm only getting a few days battery life** Here are some tips for getting maximum battery life, in no particular order:
