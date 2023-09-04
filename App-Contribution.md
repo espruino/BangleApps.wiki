@@ -4,7 +4,7 @@ When contributing a new app, you should check out the Bangle.js tutorials - spec
 
 If you're a new contributor, please get stuck in. These items are a reference for maintainers, but even if you're not sure how to check everything below we're open to contributions and can tell you if anything needs changing. However if you submit a PR and do not respond to questions on it in a week or so then we may close that PR without merging.
 
-Before merging, we'll check:
+### Before merging, we'll check:
 
 * The CI tests for a PR complete successfully (the green tick or red cross for failure by a PR)
 * The PR doesn't include changes to other apps that aren't mentioned
@@ -27,18 +27,18 @@ Before merging, we'll check:
   * Some default for multiple apps is changed
   * "Basic" apps like Android, Bootloader, Settings etc. are changed in a relevant way
 
-Nice to have:
+### Nice to have:
 
 * Screenshots (especially for clocks) - on Bangle.js 2 you can run `g.dump()` in the IDE console to get these (see https://github.com/espruino/BangleApps#screenshots)
 * A link to the new/updated app on [your own copy of the App Loader](http://www.espruino.com/Bangle.js+App+Loader#enable-github-pages) in the opening comment of the PR.
 
-For modifications to existing apps:
+### For modifications to existing apps:
 
 * We're not fond of you refactoring existing apps to your personal style - best stick with the code style used for that particular app. And if for some reason you *have* to refactor it should be in a separate commit so we can see what actually changed.
 * Avoid hacks to work around particular problems. If something is broken in some other part of Bangle.js then ideally we should raise a bug for that and fix it, rather than adding a hack to every app that wants to use that functionality.
 * Should it be a fork? See below.
 
-For forks:
+### For forks:
 
 * Is a fork needed or should the original app just be modified?
   * If the original app was very small, maybe a fork is better.
