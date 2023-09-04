@@ -30,6 +30,7 @@ Before merging, we'll check:
 Nice to have:
 
 * Screenshots (especially for clocks) - on Bangle.js 2 you can run `g.dump()` in the IDE console to get these (see https://github.com/espruino/BangleApps#screenshots)
+* A link to the new/updated app on [your own copy of the App Loader](http://www.espruino.com/Bangle.js+App+Loader#enable-github-pages) in the opening comment of the PR.
 
 For modifications to existing apps:
 
