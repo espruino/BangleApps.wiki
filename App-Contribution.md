@@ -30,7 +30,7 @@ If you're a new contributor, please get stuck in. These items are a reference fo
 ### Nice to have:
 
 * Screenshots (especially for clocks) - on Bangle.js 2 you can run `g.dump()` in the IDE console to get these (see https://github.com/espruino/BangleApps#screenshots)
-* A link to the new/updated app on [your own copy of the App Loader](http://www.espruino.com/Bangle.js+App+Loader#enable-github-pages) in the opening comment of the PR.
+* A link to the new/updated app on [your own copy of the App Loader](http://www.espruino.com/Bangle.js+App+Loader#enable-github-pages) in the opening comment of the PR. Make sure the branch used for the App Loader and the PR is the same.
 
 ### For modifications to existing apps:
 
