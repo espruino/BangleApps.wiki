@@ -44,3 +44,6 @@ If you're a new contributor, please get stuck in. These items are a reference fo
   * If the original app was very small, maybe a fork is better.
     * Battery widgets for example are tiny, and there's no point doubling the size of the code and adding a settings file if there could just be a new app instead.
   * If the original app is bigger (especially if it already has a settings page), could the change be implemented as a setting? Or if it's just a good feature/bugfix maybe it should just be added by default to the original app
+
+# Discussion/Meta
+* Preference regarding how to merge (Create a merge commit/Squash and merge/Rebase and merge). I think the precedent is to use a merge commit?
