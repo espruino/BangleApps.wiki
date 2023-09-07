@@ -16,7 +16,7 @@ If you're a new contributor, please get stuck in. These items are a reference fo
   * data files if settings are used
   * supported hardware
   * tags
-  * type(if a clock or not an app)
+  * type (if a clock or not an app)
 * Is the version bumped in metadata and ChangeLog.
 * If a new library is used in the repository
   * Have a look at licenses
