@@ -17,6 +17,7 @@ If you're a new contributor, please get stuck in. These items are a reference fo
   * supported hardware
   * tags
   * type(if a clock or not an app)
+* Is the version bumped in metadata and ChangeLog.
 * If a new library is used in the repository
   * Have a look at licenses
   * See if it was already used in the repo and stored globally in the `modules` folder (eg suncalc)
