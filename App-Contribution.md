@@ -48,3 +48,4 @@ If you're a new contributor, please get stuck in. These items are a reference fo
 
 # Discussion/Meta
 * Preference regarding how to merge (Create a merge commit/Squash and merge/Rebase and merge). I think the precedent is to use a merge commit?
+  * (Gordon) I think in general a rebase and merge is best. It seems for most PRs there aren't that many commits involved, but if there are absolutely loads then maybe squashing does make some sense
