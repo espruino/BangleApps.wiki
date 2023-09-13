@@ -17,7 +17,6 @@ If you're a new contributor, please get stuck in. These items are a reference fo
   * supported hardware
   * tags
   * type (if a clock or not an app)
-* Is the version bumped in metadata and ChangeLog.
 * If a new library is used in the repository
   * Have a look at licenses
   * See if it was already used in the repo and stored globally in the `modules` folder (eg suncalc)
@@ -33,8 +32,10 @@ If you're a new contributor, please get stuck in. These items are a reference fo
 * Screenshots (especially for clocks) - on Bangle.js 2 you can run `g.dump()` in the IDE console to get these (see https://github.com/espruino/BangleApps#screenshots)
 * A link to the new/updated app on [your own copy of the App Loader](http://www.espruino.com/Bangle.js+App+Loader#enable-github-pages) in the opening comment of the PR. Make sure the branch used for the App Loader and the PR is the same.
 
-### For modifications to existing apps:
+### For modifications to existing apps/modules:
 
+* Is the version bumped?
+* If the app utilizes pre-minified versions of the code (e.g. `app.min.js` or `lib.min.js`) make sure that was also updated.
 * We're not fond of you refactoring existing apps to your personal style - best stick with the code style used for that particular app. And if for some reason you *have* to refactor it should be in a separate commit so we can see what actually changed.
 * Avoid hacks to work around particular problems. If something is broken in some other part of Bangle.js then ideally we should raise a bug for that and fix it, rather than adding a hack to every app that wants to use that functionality.
 * Should it be a fork? See below.
@@ -47,5 +48,5 @@ If you're a new contributor, please get stuck in. These items are a reference fo
   * If the original app is bigger (especially if it already has a settings page), could the change be implemented as a setting? Or if it's just a good feature/bugfix maybe it should just be added by default to the original app
 
 # Discussion/Meta
-* Preference regarding how to merge (Create a merge commit/Squash and merge/Rebase and merge). I think the precedent is to use a merge commit?
+* Preference regarding how to merge (Create a merge commit/Squash and merge/Rebase and merge). I (thyttan) think the precedent is to use a merge commit?
   * (Gordon) I think in general a rebase and merge is best. It seems for most PRs there aren't that many commits involved, but if there are absolutely loads then maybe squashing does make some sense
