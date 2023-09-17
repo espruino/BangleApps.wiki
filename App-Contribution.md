@@ -31,6 +31,7 @@ If you're a new contributor, please get stuck in. These items are a reference fo
 
 * Screenshots (especially for clocks) - on Bangle.js 2 you can run `g.dump()` in the IDE console to get these (see https://github.com/espruino/BangleApps#screenshots)
 * A link to the new/updated app on [your own copy of the App Loader](http://www.espruino.com/Bangle.js+App+Loader#enable-github-pages) in the opening comment of the PR. Make sure the branch used for the App Loader and the PR is the same.
+* ((thyttan) is this too picky?) A commit ideally doesn't contain changes to more than one app.
 
 ### For modifications to existing apps/modules:
 
@@ -50,3 +51,4 @@ If you're a new contributor, please get stuck in. These items are a reference fo
 # Discussion/Meta
 * Preference regarding how to merge (Create a merge commit/Squash and merge/Rebase and merge). I (thyttan) think the precedent is to use a merge commit?
   * (Gordon) I think in general a rebase and merge is best. It seems for most PRs there aren't that many commits involved, but if there are absolutely loads then maybe squashing does make some sense
+* (thyttan) I added a 'nice to have' saying a commit preferably only carries changes to one app. Is that too picky? Should it be more picky? should it be less of a 'nice to have' and more of a prerequisite for merge? I asked for this on a PR [here](https://github.com/espruino/BangleApps/pull/3001#issuecomment-1713599954).
