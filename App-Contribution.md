@@ -36,7 +36,7 @@ If you're a new contributor, please get stuck in. These items are a reference fo
 ### For modifications to existing apps/modules:
 
 * Is the version bumped?
-* If the app utilizes pre-minified versions of the code (e.g. `app.min.js` or `lib.min.js`) make sure that was also updated.
+* If the app utilizes pre-minified versions of the code (e.g. `app.min.js` or `lib.min.js`) make sure that was also updated and is still working.
 * We're not fond of you refactoring existing apps to your personal style - best stick with the code style used for that particular app. And if for some reason you *have* to refactor it should be in a separate commit so we can see what actually changed.
 * Avoid hacks to work around particular problems. If something is broken in some other part of Bangle.js then ideally we should raise a bug for that and fix it, rather than adding a hack to every app that wants to use that functionality.
 * Should it be a fork? See below.
