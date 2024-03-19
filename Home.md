@@ -29,6 +29,7 @@ There's also a video for getting started with Bangle.js 2:
    * Are you still connected to the Bangle from another PC/Phone? Gadgetbridge on Android as well as iOS ANCS will keep a connection open which will stop you connecting from other devices until you manually disable it.
    * Did you connect to the Bangle from your OS's Bluetooth menu? (Android, iOS, MacOS, Windows, etc) If so, try 'unpairing' and then try connecting again but from [the App Loader](https://banglejs.com/apps).
    * Make sure that `Settings -> Bluetooth -> BLE` and  `Settings -> Bluetooth -> Programmable` are switched to "On".
+   * By default, Gadgetbridge's has `Ignore Paired Devices` set to true in Bluetooth settings so won't show previously paired devices
 * **What is currently implemented/available** See [this page](Bangle.js-2-Status)
 * **How do I get back to the clock?** Long-pressing the one button will always take you back to the default clock app, or if there is a red back-arrow in the top-left corner of the screen, that (or the button) can often be tapped to go back.
 * **Why isn't the touchscreen responding?** The touchscreen is only active when the lock symbol isn't displayed in the top left hand corner. Unlocking can be configured in several ways but the easiest is just to press the button. If you've removed the lock widget app, the lock icon won't show.
@@ -62,6 +63,11 @@ There's also a video for getting started with Bangle.js 2:
 * **Gadgetbridge can't see my Bangle.js** - Gadgetbridge needs `Location Access` set to `Always` in Android in order to find Bluetooth devices properly (on some Android devices, it only gets set to `While App is Running`). If you go to Android `Settings` then `Location access`  and `App access to location` then you can set `Bangle.js Gadgetbridge` as having access all the time.
 * **Gadgetbridge keeps disconnecting from my Bangle.js** - It may be that your phone is doing some 'battery usage optimisation' and deciding that Gadgetbridge should be shut down. See https://dontkillmyapp.com/ for device-specific advice on how to stop this happening.
 * **All my measurements in `°C`, `km`, `mph`, my date is the wrong format** - this is the default for Bangle.js. To change this, install the [Languages App](https://banglejs.com/apps/?id=locale) and set your country. After this, most apps should use the correct units.
+* **I can't see non-english Characters in messages** - by default Bangle.js only includes the ISO8859-1 character set which can render English and some European Languages.
+  * On iOS you can install `Fonts (all languages)` (or whatever Fonts library covers your use case), and as long as `Disable UTF8` is off in iOS settings (the default) then your messages should then be able to render.
+  * On Gadgetbridge:
+    * You can enable `Text as Bitmaps` to allow you to render any unknown characters (and emoji) on the phone: https://www.espruino.com/Gadgetbridge#extra-setup
+    * You can install `Fonts (all languages)` (or whatever Fonts library covers your use case), and as long as `Transliteration` is off in Gadgetbridge's Bangle.js settings (the default) then your messages should then be able to render.
 * **Can I rearrange the widgets?** Yes! You can usually remove a widget just by uninstalling the relevant app from the app loader, and to move them around you can use the widget editor app: https://banglejs.com/apps/?id=wid_edit
 
 ## Developing Apps for Bangle JS
