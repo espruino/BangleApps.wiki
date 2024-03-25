@@ -51,4 +51,5 @@ If you're a new contributor, please get stuck in. These items are a reference fo
 # Discussion/Meta
 * Preference regarding how to merge (Create a merge commit/Squash and merge/Rebase and merge). I (thyttan) think the precedent is to use a merge commit?
   * (Gordon) I think in general a rebase and merge is best. It seems for most PRs there aren't that many commits involved, but if there are absolutely loads then maybe squashing does make some sense
+    * (thyttan) I have opted to use the standard "Create a merge commit" in the github web interface for two reasons. (1) It seems to be what you and bobrippling uses. (2) My name is not attached directly to the commits made by the contributors, it seems a little fairer to me.
 * (thyttan) I added a 'nice to have' saying a commit preferably only carries changes to one app. Is that too picky? Should it be more picky? should it be less of a 'nice to have' and more of a prerequisite for merge? I asked for this on a PR [here](https://github.com/espruino/BangleApps/pull/3001#issuecomment-1713599954).
