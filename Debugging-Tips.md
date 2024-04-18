@@ -6,6 +6,39 @@ Bangle.js apps (particularly clocks) have all the code inside `{ ... }` and use 
 
 Espruino has a built-in line-by-line debugger that can be triggered by adding the `debugger` keyword in your code. More info at https://www.espruino.com/Debugger
 
+## Where was a function called?
+
+Sometimes you might have some code that calls a function, and you need to find out where/when the function was called.
+
+In that case you can replace the function with one that throws an Error instead:
+
+```JS
+foo = function() { throw new Error("Foo was called here"); }
+```
+
+When the function is called, a stack trace will then be printed to the console.
+
+You can also just add the `debugger` keyword with `foo = function() { debugger }` and Espruino will jump into debug mode, allowing you to step out/through the code at the point that the function was executed (see https://www.espruino.com/Debugger).
+
+## How often or with what arguments is a function called?
+
+Sometimes you might want to print something when a function is called, or know what arguments it was called with. In this case you can just replace the function with a new one, which still calls the old one but prints extra information:
+
+```JS
+(function(old) {
+  functionToCheck = function(arg1,arg2) {
+    console.log("Function was called with ",arg1,arg2);
+    return old(arg1,arg2);
+  };
+}(functionToCheck);
+```
+
+## Debugging JIT
+
+The [JIT compiler](https://www.espruino.com/JIT) is still quite a recent development, and so may have issues.
+
+For debugging JIT code we'd suggest first removing the `"jit"` keyword and checking if the function works. If it does, then try removing code from the JIT function until you have a very small snippet you can reproduce the problem with. You can then either change that part of your code or ideally submit a bug report with it.
+
 # Crashes
 
 If some code crashes or misbehaves, make sure you try running it when connected to the Web IDE. Often an error will produce a stack trace on the IDE's console that will point you to the exact error. If the line numbers aren't correct try disabling pretokenisation and minification in the App Loader/Web IDE and re-upload to ensure that the code on the device is exactly the same as your code.
