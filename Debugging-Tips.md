@@ -78,3 +78,16 @@ Do you have a variable that's been written, but you don't know where from? You c
 ```JS
 Object.defineProperty(global, "width", { set: () => { throw new Error("tried to set width"); } })
 ```
+
+# Low Level
+
+Espruino stores a bunch of internal state in a 'hidden' variable in the root scope. You can access it with `global["\xFF"]`
+
+Some useful fields are:
+
+* `global["\xFF"].timers` is a list of all active timers/intervals set with `setInterval/setTimeout`.
+  * `callback/cb` is the function that'll be called when the timeout expires 
+  * `time` is the time until it fires (in system 'ticks' - 1/1024*1024 on nRF52 builds)
+  * `interval/int` (if set) means it's an interval, and is the time for each repetition
+* `global["\xFF"].watches` is a list of all active watches from `setWatch`
+* `global["\xFF"].modules` is an object showing all loaded modules
