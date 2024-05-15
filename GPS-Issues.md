@@ -1,7 +1,7 @@
 
 **My GPS does not seem to be working**
 
-The GPS can take several minutes (sometimes over 10) to get a first fix.  Place the watch outside in the open and don't move around.  You can use one of the Apps to switch the GPS on like GPSinfo or GPStouch (Bangle 2).
+The GPS can take several minutes (sometimes over 10) to get a first fix.  Place the watch outside in the open and don't move around, and upload AGPS info from [the Assisted GPS app](https://banglejs.com/apps/?id=assistedgps) to drastically reduce the time needed to get a fix.  You can use one of the Apps to switch the GPS on like GPSinfo or GPStouch (Bangle 2).
 
 
 **How can I tell if my GPS is working**
