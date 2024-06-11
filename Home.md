@@ -105,11 +105,11 @@ Two types of software run on Bangle.js:
 
 Once you're up and running and connected with the [App Loader](https://banglejs.com/apps/) you might want to install some apps. Here are some recommended ones:
 
-[Languages](https://banglejs.com/apps/#locale) provides translations for different countries. At the moment this will not translate app apps, but will change dates, speed, distance, temperature, etc. More [info here](https://www.espruino.com/Bangle.js+Locale).
+[Languages](https://banglejs.com/apps/#locale) provides translations for different countries. At the moment this will not translate apps, but will change dates, speed, distance, temperature, etc. More [info here](https://www.espruino.com/Bangle.js+Locale).
 
 ### Phone integration
 
-[Android](https://banglejs.com/apps/#android) app provides integration with the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your Android phone and allows you to see messages and other information on your watch. [iOS](https://banglejs.com/apps/#ios) app provides integration with iOS phones and allows you to see messages and other information on your watch.
+[Android](https://banglejs.com/apps/#android) app provides integration with the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your Android phone and allows you to see messages and other information on your watch. [iOS](https://banglejs.com/apps/#ios) app provides similar functionality for Apple devices.
 
 ### Hardware sensors
 
