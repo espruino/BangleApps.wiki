@@ -113,8 +113,10 @@ Once you're up and running and connected with the [App Loader](https://banglejs.
 
 ### Hardware sensors
 
-[Pedometer Widget](https://banglejs.com/apps/#widpedom) will show your current step count for the day in the top bar. [Heart Rate Monitor]
-(https://banglejs.com/apps/#hrm) will display PPG (heart rate) measurements from the heart rate sensor on Bangle.js.
+[Pedometer Widget](https://banglejs.com/apps/#widpedom) will show your current step count for the day in the top bar. 
+[Heart Rate Monitor](https://banglejs.com/apps/#hrm) will display PPG (heart rate) measurements from the heart rate sensor on Bangle.js.
+
+Altimeter in Bangle.js2 is very fast and accurate, but needs calibration. You can use [Altimeter](https://banglejs.com/apps/#altimeter) to calibrate it if you know either pressure or current altitude. Rest of the system will then use that calibration, until reboot. You may need to do calibration daily.
 
 ### GPS functionality
 
