@@ -107,6 +107,14 @@ Once you're up and running and connected with the [App Loader](https://banglejs.
 
 [Languages](https://banglejs.com/apps/#locale) provides translations for different countries. At the moment this will not translate apps, but will change dates, speed, distance, temperature, etc. More [info here](https://www.espruino.com/Bangle.js+Locale).
 
+### Timekeeping
+
+Crystal in Bangle.js2 is not calibrated, so its timekeeping is 'not great'. If you connect to cellphone every day, it is not a problem, but for usage without cellphone, you may want to install [Adjust clock](https://banglejs.com/apps/#widadjust).
+
+Bangle.js2 does not have a speaker, but vibration motor can be used for alarms. Use [Alarms & Timers](https://banglejs.com/apps/#alarm) tool for that.
+
+Battery can last for weeks with light use, but it is easy to drain battery within hours with heavy GPS use. Use [Drained](https://banglejs.com/apps/#drained) to prevent that.
+
 ### Phone integration
 
 [Android](https://banglejs.com/apps/#android) app provides integration with the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your Android phone and allows you to see messages and other information on your watch. [iOS](https://banglejs.com/apps/#ios) app provides similar functionality for Apple devices.
