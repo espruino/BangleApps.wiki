@@ -105,13 +105,21 @@ Two types of software run on Bangle.js:
 
 Once you're up and running and connected with the [App Loader](https://banglejs.com/apps/) you might want to install some apps. Here are some recommended ones:
 
-* [Pedometer Widget](https://banglejs.com/apps/#widpedom) - show your current step count for the day in the top bar
-* [Android](https://banglejs.com/apps/#android) - This provides integration with the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your Android phone and allows you to see messages and other information on your watch.
-* [iOS](https://banglejs.com/apps/#ios) - This provides integration with iOS phones and allows you to see messages and other information on your watch.
-* [Heart Rate Monitor](https://banglejs.com/apps/#hrm) - see live PPG (heart rate) measurements from the heart rate sensor on Bangle.js
-* [Open Street Map](https://banglejs.com/apps/#openstmap) - upload a map of a specific area to your Bangle.js
-* [Recorder](https://banglejs.com/apps/#recorder) - can be used to record GPS/heart rate/steps/etc and then export them as GPX/KML/CSV files for use in apps like Strava.
-* [Languages](https://banglejs.com/apps/#locale) - provides translations for different countries. At the moment this will not translate app apps, but will change dates, speed, distance, temperature, etc. More [info here](https://www.espruino.com/Bangle.js+Locale)
+[Languages](https://banglejs.com/apps/#locale) provides translations for different countries. At the moment this will not translate app apps, but will change dates, speed, distance, temperature, etc. More [info here](https://www.espruino.com/Bangle.js+Locale).
 
+### Phone integration
+
+[Android](https://banglejs.com/apps/#android) app provides integration with the [Gadgetbridge app](http://www.espruino.com/Gadgetbridge) on your Android phone and allows you to see messages and other information on your watch. [iOS](https://banglejs.com/apps/#ios) app provides integration with iOS phones and allows you to see messages and other information on your watch.
+
+### Hardware sensors
+
+[Pedometer Widget](https://banglejs.com/apps/#widpedom) will show your current step count for the day in the top bar. [Heart Rate Monitor]
+(https://banglejs.com/apps/#hrm) will display PPG (heart rate) measurements from the heart rate sensor on Bangle.js.
+
+### GPS functionality
+
+For recording tracks use [Recorder](https://banglejs.com/apps/#recorder). It can also record heart rate/steps/etc and then export them as GPX/KML/CSV files for use in apps like Strava. It is available as a library for other apps.
+
+Bangle.js2 is not great platform for displaying maps, but still some solutions exist. "[Open Street Map](https://banglejs.com/apps/#openstmap) can be used for displaying raster maps, it can also display past track and waypoints.
 
 Feel free to edit this wiki and add new suggested apps and information!
