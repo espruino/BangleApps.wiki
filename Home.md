@@ -113,7 +113,8 @@ Crystal in Bangle.js2 is not calibrated, so its timekeeping is 'not great'. If y
 
 Bangle.js2 does not have a speaker, but vibration motor can be used for alarms. Use [Alarms & Timers](https://banglejs.com/apps/#alarm) tool for that.
 
-Battery can last for weeks with light use, but it is easy to drain battery within hours with heavy GPS use. Use [Drained](https://banglejs.com/apps/#drained) to prevent that.
+Battery can last for weeks with light use, but it is easy to drain battery within hours with heavy GPS use.
+Use [Drained](https://banglejs.com/apps/#drained) to prevent that.
 
 ### Phone integration
 
@@ -130,6 +131,6 @@ Altimeter in Bangle.js2 is very fast and accurate, but needs calibration. You ca
 
 For recording tracks use [Recorder](https://banglejs.com/apps/#recorder). It can also record heart rate/steps/etc and then export them as GPX/KML/CSV files for use in apps like Strava. It is available as a library for other apps.
 
-Bangle.js2 is not great platform for displaying maps, but still some solutions exist. "[Open Street Map](https://banglejs.com/apps/#openstmap) can be used for displaying raster maps, it can also display past track and waypoints.
+Bangle.js2 is not great platform for displaying maps, but still some solutions exist. [Open Street Map](https://banglejs.com/apps/#openstmap) can be used for displaying raster maps, it can also display past track and waypoints.
 
 Feel free to edit this wiki and add new suggested apps and information!
