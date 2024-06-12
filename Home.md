@@ -107,6 +107,8 @@ Once you're up and running and connected with the [App Loader](https://banglejs.
 
 [Languages](https://banglejs.com/apps/#locale) provides translations for different countries. At the moment this will not translate apps, but will change dates, speed, distance, temperature, etc. More [info here](https://www.espruino.com/Bangle.js+Locale).
 
+If you have too many applications in the launcher, you may want to look at [Folder launcher](https://banglejs.com/apps/#folderlaunch). Organizing applications into folders allows access without excessive scrolling, organization can be done on watch or from web browser.
+
 ### Timekeeping
 
 Crystal in Bangle.js2 is not calibrated, so its timekeeping is 'not great'. If you connect to cellphone every day, it is not a problem, but for usage without cellphone, you may want to install [Adjust clock](https://banglejs.com/apps/#widadjust).
