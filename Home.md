@@ -30,6 +30,7 @@ There's also a video for getting started with Bangle.js 2:
    * Did you connect to the Bangle from your OS's Bluetooth menu? (Android, iOS, MacOS, Windows, etc) If so, try 'unpairing' and then try connecting again but from [the App Loader](https://banglejs.com/apps).
    * Make sure that `Settings -> Bluetooth -> BLE` and  `Settings -> Bluetooth -> Programmable` are switched to "On".
    * By default, Gadgetbridge's has `Ignore Paired Devices` set to true in Bluetooth settings so won't show previously paired devices
+   * Has your Bangle somehow got stuck so you can't change settings? Eg. you disabled Bluetooth and removed the Settings app? Hold the button down for ~10s to reboot fully and enter the recovery menu where Bluetooth will be activated: https://www.espruino.com/Bangle.js2#recovery-menu
 * **What is currently implemented/available** See [this page](Bangle.js-2-Status)
 * **How do I get back to the clock?** Long-pressing the one button will always take you back to the default clock app, or if there is a red back-arrow in the top-left corner of the screen, that (or the button) can often be tapped to go back.
 * **Why isn't the touchscreen responding?** The touchscreen is only active when the lock symbol isn't displayed in the top left hand corner. Unlocking can be configured in several ways but the easiest is just to press the button. If you've removed the lock widget app, the lock icon won't show.
