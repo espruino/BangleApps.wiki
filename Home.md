@@ -25,6 +25,7 @@ There's also a video for getting started with Bangle.js 2:
 ## FAQ: Frequently asked questions
 
 * **I can't turn my Bangle.js on!** We ship Bangle.js turned off to comply with shipping regulations. To turn it on you need to hold the button for around 2 seconds. 
+   * Release the button as soon as you see the screen go white - holding the button for too long will put the watch in bootloader (DFU) mode and you'll need to hold the button down again to exit it.
    * The button is tactile - when pressing you should feel a 'click' - if you don't it may be because you're not pressing hard enough.
    * If the Bangle does not turn on, please leave it connected to a USB charger for 2 hours and try again (when the Bangle is off there is no notification onscreen about when it is charging or not)
 * **How do I set the time?** You can do so from the Settings app on the watch (see below about using the menus) but we'd recommend just going to the [the App Loader](https://banglejs.com/apps) website. If the watch time hasn't been set, when you connect the time and timezone will automatically be set up to that of your Web Browser. You can force it later using `Set Bangle.js time` in the `More...` tab.
