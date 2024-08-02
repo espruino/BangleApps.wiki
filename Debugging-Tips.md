@@ -63,7 +63,7 @@ You can use `E.getSizeOf(global,1)` which will return an array of all the conten
 
 **Advanced:** you can dump all variables, one per line with `E.dumpVariables` (you may have to enable logging in the IDE to capture all the lines). It's then possible to compare the two dumps with a `diff` tool to see if there are any new variables defined. Tracking down what a variable corresponds to get be tricky.
 
-You can also use [EspruinoMemView](https://github.com/espruino/EspruinoMemView) - this is a web app that connects to your device, calls `E.dumpVariables` and shows you the contents of memory in a graphical format. It can help you find areas of your code where a lot of memory is used.
+You can also use [EspruinoMemView](https://github.com/espruino/EspruinoMemView) - this is a web app that connects to your device, calls `E.dumpVariables` and shows you the contents of memory in a graphical format. It can help you find areas of your code where a lot of memory is used (they appear as big circles of points).
 
 ## Memory leaks during 'fast load'
 
