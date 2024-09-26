@@ -54,6 +54,7 @@ There's also a video for getting started with Bangle.js 2:
 * **I am having trouble with the GPS** See [GPS Issues](https://github.com/espruino/BangleApps/wiki/GPS-Issues)
 * **My screen get shifted up with `-> Bluetooth` messages, my settings don't seem to be applying** This is because your `.boot0` file has got corrupted on the Bangle. It's a problem that can occur on some Bangle.js v2 with Bangle.js firmwares before `2.11`. Make sure all your apps are up to date, then go to `Settings -> Utils -> Rewrite Settings`. This will fix the issue, however to stop it happening again you'll need to [update your Bangle.js firmware](https://www.espruino.com/Bangle.js2#firmware-updates)
 * **I'm only getting a few days battery life** Here are some tips for getting maximum battery life, in no particular order:
+  * **Are you running an old firmware version?** 2v23 and earlier in particular had problems on some watches, and upgrading to 2v24 would fix this.
   * Minimise the use of the GPS.  If the GPS is left on it will drain the battery within 6 hours.   
   * Minimise use of the heart rate monitor.   Set heart rate monitoring to off or every 10 minutes in the Health app.   
   * Set the LCD brightness to a lower value (for example 0.3)
