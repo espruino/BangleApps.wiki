@@ -33,7 +33,8 @@ There's also a video for getting started with Bangle.js 2:
    * Make sure that `Settings -> Bluetooth -> BLE` and  `Settings -> Bluetooth -> Programmable` are switched to "On".
    * By default, Gadgetbridge's has `Ignore Paired Devices` set to true in Bluetooth settings so won't show previously paired devices
    * Has your Bangle somehow got stuck so you can't change settings? Eg. you disabled Bluetooth and removed the Settings app? Hold the button down for ~10s to reboot fully and enter the recovery menu where Bluetooth will be activated: https://www.espruino.com/Bangle.js2#recovery-menu
-* **What is currently implemented/available** See [this page](Bangle.js-2-Status)
+* **What features are currently implemented/available** See [this page](Bangle.js-2-Status)
+* **How can I find documentation on apps?** Pretty much all apps have their documentation in the [App Loader](https://banglejs.com/apps/). Find the app and click `Read more...` under the description. For instance [here is the documentation for the Settings app](https://banglejs.com/apps/?id=setting&readme)
 * **How do I get back to the clock?** Long-pressing the one button will always take you back to the default clock app, or if there is a red back-arrow in the top-left corner of the screen, that (or the button) can often be tapped to go back.
 * **Why does my Bangle keep showing the original clock when I installed a new one?** This is because of the default clock you've
 configured. Either delete all other clocks, or just go to `Settings -> System -> Clock` to choose a new default clock.
