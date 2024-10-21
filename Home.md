@@ -37,7 +37,10 @@ There's also a video for getting started with Bangle.js 2:
    * Has your Bangle somehow got stuck so you can't change settings? Eg. you disabled Bluetooth and removed the Settings app? Hold the button down for ~10s to reboot fully and enter the recovery menu where Bluetooth will be activated: https://www.espruino.com/Bangle.js2#recovery-menu
 * **What is currently implemented/available** See [this page](Bangle.js-2-Status)
 * **How do I get back to the clock?** Long-pressing the one button will always take you back to the default clock app, or if there is a red back-arrow in the top-left corner of the screen, that (or the button) can often be tapped to go back.
+* **Why does my Bangle keep showing the original clock when I installed a new one?** This is because of the default clock you've
+configured. Either delete all other clocks, or just go to `Settings -> System -> Clock` to choose a new default clock.
 * **Why isn't the touchscreen responding?** The touchscreen is only active when the lock symbol isn't displayed in the top left hand corner. Unlocking can be configured in several ways but the easiest is just to press the button. If you've removed the lock widget app, the lock icon won't show.
+* **It's hard to press the right place with the touchscreen** Try `Settings -> System -> LCD -> Calibrate` - this will ask you to press on a few distinct areas and will then work out the best calibration to use to ensure your presses are reported in the right place.
 * **How do I open apps?** When viewing the clock wake the watch if necessary (with a button press) then short press the button once to go to the launcher. In the default launcher, drag the screen to scroll, and tap the icon you want to launch
 * **Why does my backlight keep turning on?** By default Bangle.js has a 'wake on twist' feature enabled that can sometimes register a twist when there isn't one. This can be turned off from `Settings -> System -> LCD -> Wake on Twist`
 * **How do I select from menus?** In text menus, drag your finger up and down to change the selected entry, and then tap on the menu item to select (When Bangle.js 2 launched, this behaviour was different).
