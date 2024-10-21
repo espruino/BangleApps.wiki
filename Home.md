@@ -119,7 +119,7 @@ If you have too many applications in the launcher, you may want to look at [Fold
 
 ### Timekeeping
 
-Crystal in Bangle.js2 is not calibrated, so its timekeeping is 'not great'. If you connect to cellphone every day, it is not a problem, but for usage without cellphone, you may want to install [Adjust clock](https://banglejs.com/apps/#widadjust).
+Crystal in Bangle.js2 is not calibrated, so its timekeeping is 'not great' unless you stay connected to a companion device like an Android/iOS phone. For usage without cellphone, you may want to install [Adjust clock](https://banglejs.com/apps/#widadjust).
 
 Bangle.js2 does not have a speaker, but vibration motor can be used for alarms. Use [Alarms & Timers](https://banglejs.com/apps/#alarm) tool for that.
 
@@ -139,12 +139,15 @@ Altimeter in Bangle.js2 is very fast and accurate, but needs calibration. You ca
 
 ### GPS functionality
 
-GPS in Bangle.js2 is not terrible, but it is not as good those in modern cellphones. Loading AGPS data into watch helps a lot, you can use [A-GPS Data Downloader App](https://banglejs.com/apps/#agpsdata) for that. Alternatively, remember to turn on GPS in a place with great view of sky to download almanach from the sattelites. Note that cold start can take few minutes. You can use [Sky Spy](https://banglejs.com/apps/#skyspy) to monitor signal acquisition. Note that trying to acquire GPS indoor will usually not be possible, and that doing cold start under trees may take hour or not work at all. But if you acquire fix in open area, GPS will usually continue working under the trees.
+The GPS in Bangle.js2 is not as good as those in modern cellphones. Loading up to date (within 48 hours) AGPS data into watch helps a lot. You can do this manually with [the AGPS Updater app](https://banglejs.com/apps/?id=assistedgps) or you can use [A-GPS Data Downloader App](https://banglejs.com/apps/#agpsdata). Alternatively, remember to turn on GPS in a place with great view of sky to download almanac from the satellites. Note that cold start (eg no AGPS data) can take few minutes. You can use [Sky Spy](https://banglejs.com/apps/#skyspy) to monitor signal acquisition. Note that trying to acquire GPS indoor will usually not be possible, and that doing cold start under trees may take hour or not work at all. But if you acquire fix in open area, GPS will usually continue working under the trees.
 
 For recording tracks use [Recorder](https://banglejs.com/apps/#recorder). It can also record heart rate/steps/etc and then export them as GPX/KML/CSV files for use in apps like Strava. It is available as a library for other apps, so you can use [Run+](https://banglejs.com/apps/#runplus) to display statistics such as speed and distance covered as a bonus when you keep it in foreground and have good GPS reception.
 
 Navigation to GPS coordinates is supported. Use [Waypoints](https://banglejs.com/apps/#waypoints) to edit waypoints from web browser or from watch. You can also mark current position on the watch. [Waypointer Moto](https://banglejs.com/apps/#wpmoto) can then be used to display arrow and distance to given waypoint.
 
-Bangle.js2 is not great platform for displaying maps, but still some solutions exist. [Open Street Map](https://banglejs.com/apps/#openstmap) can be used for displaying raster maps, it can also display past track and waypoints.
+Bangle.js2 is not a great platform for displaying maps, but still some solutions exist. [Open Street Map](https://banglejs.com/apps/#openstmap) can be used for displaying raster maps, it can also display past track and waypoints.
+
+Updates
+--------
 
 Feel free to edit this wiki and add new suggested apps and information!
