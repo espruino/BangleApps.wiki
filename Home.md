@@ -56,15 +56,16 @@ configured. Either delete all other clocks, or just go to `Settings -> System ->
 * **I am having trouble with the GPS** See [GPS Issues](https://github.com/espruino/BangleApps/wiki/GPS-Issues)
 * **My screen get shifted up with `-> Bluetooth` messages, my settings don't seem to be applying** This is because your `.boot0` file has got corrupted on the Bangle. It's a problem that can occur on some Bangle.js v2 with Bangle.js firmwares before `2.11`. Make sure all your apps are up to date, then go to `Settings -> Utils -> Rewrite Settings`. This will fix the issue, however to stop it happening again you'll need to [update your Bangle.js firmware](https://www.espruino.com/Bangle.js2#firmware-updates)
 * **I'm only getting a few days battery life** Here are some tips for getting maximum battery life, in no particular order:
-  * **Are you running an old firmware version?** 2v23 and earlier in particular had problems on some watches, and upgrading to 2v24 would fix this.
+  * **Are you running an old firmware version?** 2v23 and earlier in particular had problems on some watches, and upgrading to 2v24 or later will fix this.
+  * Use a clock that updates once per minute rather than every second 
   * Minimise the use of the GPS.  If the GPS is left on it will drain the battery within 6 hours.   
   * Minimise use of the heart rate monitor.   Set heart rate monitoring to off or every 10 minutes in the Health app.   
+    * If you have a clock face with the heart rate 'clock info' showing the HRM is on by default. Changing `Settings -> Apps -> Clock Info -> HRM` to `Tap` will cause the HRM to be enabled only for 1 minute when the info item is shown or tapped
+  * If you use your Bangle for message Notifications and routinely leave unread messages. Turn off `Settings -> Apps -> Messages -> Flash Icon` or even consider deleting the Messages Widget app.
   * Set the LCD brightness to a lower value (for example 0.3)
   * Set the LCD timeout to 5 or 10 seconds
-  * Turn off `Settings -> System -> LCD -> Wake on Twist`
+  * Turn off `Settings -> System -> LCD -> Wake on Twist` to reduce wakeups (this is now off by default)
   * Turn off Bluetooth (this has quite a low impact on battery life)
-  * Use a clock that updates once per minute 
-  * Avoid flashing lots of apps to the storage, doing this several times a day will drain the battery.
 * **The back of my Bangle looks scratched (where the heart rate monitor is)** - the heart rate monitor comes with a protective covering which is a very soft plastic film and scratches easily. Please just remove it!
 * **The Heart rate monitor isn't working well** - check the last point - you may need to remove the protective film! The HRM currently doesn't work well when you are moving around, but if you don't move suddenly the heart rate monitor should pick your heart rate up in ~30 seconds.
 * **My Bangle.js is running slow** - First, ensure your Bangle.js firmware and apps are up to date - new firmwares have had big speed improvements. Otherwise:
