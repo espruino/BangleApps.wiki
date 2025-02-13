@@ -80,7 +80,10 @@ configured. Either delete all other clocks, or just go to `Settings -> System ->
     * You can enable `Text as Bitmaps` to allow you to render any unknown characters (and emoji) on the phone: https://www.espruino.com/Gadgetbridge#extra-setup
     * You can install `Fonts (all languages)` (or whatever Fonts library covers your use case), and as long as `Transliteration` is off in Gadgetbridge's Bangle.js settings (the default) then your messages should then be able to render.
 * **Can I rearrange the widgets?** Yes! You can usually remove a widget just by uninstalling the relevant app from the app loader, and to move them around you can use the widget editor app: https://banglejs.com/apps/?id=wid_edit
-* **When my Bangle.js is set as a HID device, my phone's onscreen keyboard doesn't display** In your phone's Bluetooth settings, click on the settings icon for the Bangle's connection, then Keyboard Settings, then make sure that the option for "use on-screen keyboard" is checked on 
+* **When my Bangle.js is set as a HID device, my phone's onscreen keyboard doesn't display** In your phone's Bluetooth settings, click on the settings icon for the Bangle's connection, then Keyboard Settings, then make sure that the option for "use on-screen keyboard" is set to `on`
+* **My Bangle is Boot Looping/displaying `BANK0 INVALID` after a firmware update.** This can happen because of a failed firmware update, but it's easy to fix. Follow the instructions on https://www.espruino.com/Firmware+Update#android-ios-app to use an app or the Web IDE to upload the firmware image directly via the bootloader (not the App Loader). **Note:** if you haven't updated your bootloader recently then it may have issues connecting to iOS devices caused by an iOS update since Bangle.js was released - see the link above for more information.
+
+
 
 ## Developing Apps for Bangle JS
 * [Bangle JS Tutorials](https://www.espruino.com/Bangle.js2#tutorials)
