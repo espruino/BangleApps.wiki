@@ -153,6 +153,12 @@ Navigation to GPS coordinates is supported. Use [Waypoints](https://banglejs.com
 
 Bangle.js2 is not a great platform for displaying maps, but still some solutions exist. [Open Street Map](https://banglejs.com/apps/#openstmap) can be used for displaying raster maps, it can also display past track and waypoints.
 
+## Alternative default configurations
+
+Out of the box the Bangle.js watch is set up with the default apps and configurations that are packed with the firmware. These can be swapped out in one go by installing an alternative default configuration. Giving you a different starting point for tweaking your watch to your liking.
+
+At time of writing there is only [one such alternative default configuration](https://banglejs.com/apps/?q=thyttan).
+
 Updates
 --------
 
