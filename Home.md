@@ -157,6 +157,8 @@ Bangle.js2 is not a great platform for displaying maps, but still some solutions
 
 Out of the box the Bangle.js watch is set up with the default apps and configurations that are packed with the firmware. These can be swapped out in one go by installing an alternative default configuration. Giving you a different starting point for tweaking your watch to your liking.
 
+Remember to do a backup of your watch if you'd want to restore your current set up after trying some other configuration - since they will wipe the watch clean first!
+
 At time of writing there is only [one such alternative default configuration](https://banglejs.com/apps/?q=thyttan).
 
 Updates
