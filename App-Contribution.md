@@ -10,7 +10,7 @@ If you're a new contributor, please get stuck in. These items are a reference fo
 * The PR doesn't include changes to other apps that aren't mentioned
 * The PR doesn't include temporary/accidentally committed files
 * Compatibility with current stable firmware version (and maybe most recent?)
-* Compatibility with dark/bright themes
+* Compatibility with dark/light themes
 * Useful/correct metadata 
   * storage files listed
   * data files if settings are used
