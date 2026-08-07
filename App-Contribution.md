@@ -17,6 +17,9 @@ If you're a new contributor, please get stuck in. These items are a reference fo
   * supported hardware
   * tags
   * type (if a clock or not an app)
+* Naming
+  * widgets should begin with `wid`
+  * clockinfo-only apps should begin with `clkinfo`
 * If a new library is used in the repository
   * Have a look at licenses
   * See if it was already used in the repo and stored globally in the `modules` folder (eg suncalc)
